@@ -1,0 +1,87 @@
+.panel {
+  position: absolute;
+  right: 14px;
+  top: 54px;
+  width: 220px;
+  background: var(--bg);
+  border: 0.5px solid var(--border-md);
+  border-radius: var(--radius);
+  padding: 14px;
+  font-size: 13px;
+  z-index: 20;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: var(--text2);
+  line-height: 1;
+  padding: 0;
+}
+
+.close:hover { color: var(--text); }
+
+.title {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  padding-right: 20px;
+  color: var(--text);
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+.label {
+  font-size: 11px;
+  color: var(--text2);
+  min-width: 50px;
+  padding-top: 1px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.value {
+  font-size: 12px;
+  color: var(--text);
+  flex: 1;
+  word-break: break-word;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.chip {
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 10px;
+}
+
+.deleteBtn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 6px;
+  font-size: 12px;
+  background: transparent;
+  border: 0.5px solid #E24B4A;
+  border-radius: var(--radius-sm);
+  color: #E24B4A;
+  transition: background 0.15s;
+}
+
+.deleteBtn:hover {
+  background: #FCEBEB;
+  color: #A32D2D;
+}
